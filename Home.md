@@ -2,9 +2,6 @@ Welcome to the Armory Wiki!
 
 ***
 
-# Table of Contents
-1. Installation [TODO]
-2. Configuration
+1. Getting Started [TODO]
+2. [[Configuration|Configuration]]
 
-
-***
